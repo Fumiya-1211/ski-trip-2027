@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>2月のスキー旅行 2泊3日 — 4人の行き先くらべ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · genre: playful · macrostructure: Map / Diagram · theme: custom (vibe: "朝いちのゲレンデ・リフト券の黄色") · enrichment: Tier B hand-built SVG (路線の図) · nav: none (1ページ) · footer: Ft5 Statement
+ * paper oklch(98.6% 0.006 235) · accent oklch(87% 0.15 95) lift-ticket yellow · route oklch(46% 0.13 252) · Dela Gothic One + Zen Kaku Gothic New
+ * pre-emit critique: P4 H4 E4 S5 R4 V5
+ */
+:root{
+  --paper:oklch(98.6% 0.006 235);
+  --paper-2:oklch(95.6% 0.012 235);
+  --ink:oklch(25% 0.035 255);
+  --ink-soft:oklch(40% 0.03 255);
+  --muted:oklch(52% 0.02 255);
+  --line:oklch(89% 0.012 240);
+  --route:oklch(46% 0.13 252);
+  --route-soft:oklch(92% 0.03 250);
+  --tag:oklch(87% 0.15 95);
+  --tag-ink:oklch(28% 0.05 85);
+  --heat-2:oklch(62% 0.1 252);
+  --heat-3:oklch(80% 0.06 250);
+  --on-ink-soft:oklch(85% 0.02 240);
+  --font-display:"Dela Gothic One","Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  --font-body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",system-ui,sans-serif;
+  --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;
+  --fs-xs:.78rem;--fs-sm:.88rem;--fs-base:1rem;--fs-lg:1.2rem;--fs-xl:1.5rem;--fs-2xl:1.9rem;--fs-3xl:2.5rem;
+  --radius:6px;
+  --shadow:0 1px 2px oklch(25% 0.035 255 / .06),0 6px 20px -12px oklch(25% 0.035 255 / .25);
+  --measure:720px;
+  --ease-out:cubic-bezier(.2,.7,.2,1);
+}
+[hidden]{display:none !important}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:var(--fs-base);line-height:1.8;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-style:normal;line-height:1.3;word-break:auto-phrase;overflow-wrap:anywhere;min-width:0;margin:0}
+p{margin:0 0 var(--sp-4)}
+a{color:var(--route);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--route);outline-offset:2px;border-radius:2px}
+.wrap{max-width:var(--measure);margin:0 auto;padding:0 var(--sp-5)}
+.wide{max-width:960px;margin:0 auto;padding:0 var(--sp-5)}
+small,.note{font-size:var(--fs-sm);color:var(--muted)}
+mark{background:linear-gradient(transparent 55%,var(--tag) 55%);color:inherit;padding:0 .1em}
+.num{font-family:var(--font-display);font-weight:400;letter-spacing:.01em}
+
+/* ---------- 冒頭 ---------- */
+header.top{padding:var(--sp-8) 0 var(--sp-6)}
+header.top h1{font-family:var(--font-display);font-weight:400;font-size:clamp(2rem,7.5vw,3.4rem);letter-spacing:.01em;word-break:keep-all}
+header.top .sub{margin-top:var(--sp-4);font-size:var(--fs-lg);color:var(--ink-soft)}
+header.top .meta{margin-top:var(--sp-3);font-size:var(--fs-sm);color:var(--muted)}
+
+.answer{margin:var(--sp-6) 0 0;padding:var(--sp-5);background:var(--ink);color:var(--paper);border-radius:var(--radius)}
+.answer h2{font-size:var(--fs-lg);font-weight:900;margin-bottom:var(--sp-3)}
+.answer ul{margin:0;padding-left:1.2em}
+.answer li{margin:var(--sp-2) 0}
+.answer strong{color:var(--tag)}
+.answer a{color:var(--tag)}
+
+/* ---------- 地図 ---------- */
+section{padding:var(--sp-8) 0 0}
+section>.wrap>h2,section>.wide>h2{font-size:var(--fs-2xl);font-weight:900;margin-bottom:var(--sp-4)}
+.lead{color:var(--ink-soft);margin-bottom:var(--sp-5)}
+figure.map{margin:0;background:var(--paper-2);border-radius:var(--radius);padding:var(--sp-4)}
+figure.map svg{display:block;width:100%;height:auto;max-height:560px}
+figure.map figcaption{font-size:var(--fs-sm);color:var(--muted);margin-top:var(--sp-3);display:flex;flex-wrap:wrap;gap:var(--sp-2) var(--sp-5)}
+.lg{display:inline-flex;align-items:center;gap:var(--sp-2)}
+.lg i{display:inline-block;width:22px;height:0;border-top:4px solid var(--route)}
+.lg i.bus{border-top:3px dotted var(--route)}
+.lg i.fly{border-top:2px dashed var(--ink-soft)}
+.lg b{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.lg u{display:inline-block;width:16px;height:12px;background:var(--tag);text-decoration:none}
+
+/* ---------- くらべ ---------- */
+.bars{display:grid;gap:var(--sp-4);margin:var(--sp-5) 0 var(--sp-3)}
+.bar-row{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:var(--sp-3);align-items:center}
+.bar-row .who{font-weight:700;font-size:var(--fs-sm)}
+.bar-row .who a{color:var(--ink);text-decoration:none}
+.bar-row .who a:hover{text-decoration:underline}
+.track{position:relative;height:30px;background:var(--paper-2);border-radius:3px}
+.range{position:absolute;top:5px;bottom:5px;background:var(--route);border-radius:3px}
+.range.hot{background:var(--tag);outline:2px solid var(--tag-ink);outline-offset:-2px}
+.bar-row .who span{display:block;font-family:var(--font-display);font-weight:400;font-size:var(--fs-sm);color:var(--ink-soft)}
+.scale{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:var(--sp-3);font-size:var(--fs-xs);color:var(--muted)}
+.scale div{display:flex;justify-content:space-between}
+
+.matrix th,.matrix td{word-break:keep-all}
+.matrix{width:100%;border-collapse:separate;border-spacing:3px;margin-top:var(--sp-5);font-size:var(--fs-sm)}
+.matrix th{font-weight:700;text-align:left;padding:var(--sp-2);color:var(--ink-soft)}
+.matrix thead th{text-align:center;font-size:var(--fs-xs)}
+.matrix td{text-align:center;padding:var(--sp-2) var(--sp-1);border-radius:3px;font-variant-numeric:tabular-nums;font-weight:700}
+.t1{background:var(--route);color:var(--paper)}
+.t2{background:var(--heat-2);color:var(--paper)}
+.t3{background:var(--heat-3)}
+.t4{background:var(--route-soft);color:var(--ink-soft)}
+.scroll-x{overflow-x:auto}
+
+/* ---------- プラン ---------- */
+.plan{padding:var(--sp-8) 0 var(--sp-6);border-top:1px solid var(--line);margin-top:var(--sp-7)}
+.plan-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--sp-4);align-items:start}
+.ticket{position:relative;width:64px;height:76px;background:var(--tag);color:var(--tag-ink);border-radius:4px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;font-family:var(--font-display);font-size:2.2rem;line-height:1;box-shadow:var(--shadow)}
+.ticket::before{content:"";position:absolute;top:9px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--paper)}
+.plan-head h2{font-size:var(--fs-2xl);font-weight:900}
+.plan-head .tagline{margin-top:var(--sp-2);color:var(--ink-soft)}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--sp-2) var(--sp-5);margin:var(--sp-5) 0}
+.price .big{font-family:var(--font-display);font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.1}
+.price .big small{font-family:var(--font-body);font-size:var(--fs-sm);color:var(--muted);font-weight:700;margin-left:4px}
+.price .others{font-size:var(--fs-sm);color:var(--ink-soft)}
+.plan h3{font-size:var(--fs-lg);font-weight:900;margin:var(--sp-6) 0 var(--sp-3)}
+.good{margin:0;padding-left:1.2em}
+.good li{margin:var(--sp-1) 0}
+.routes{width:100%;border-collapse:collapse;font-size:var(--fs-sm)}
+.routes th,.routes td{padding:var(--sp-3) var(--sp-2);border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.routes th{white-space:nowrap;width:4.5em}
+.routes td.t{white-space:nowrap;font-weight:700;width:5.5em}
+.days{list-style:none;margin:0;padding:0;border-left:3px solid var(--route);}
+.days li{position:relative;padding:0 0 var(--sp-4) var(--sp-5)}
+.days li::before{content:"";position:absolute;left:-8px;top:.45em;width:13px;height:13px;border-radius:50%;background:var(--paper);border:3px solid var(--route)}
+.days li b{display:block}
+.cost{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--sp-1) var(--sp-4);font-size:var(--fs-sm);margin:0}
+.cost dt{color:var(--ink-soft)}
+.cost dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.cost .sum{border-top:2px solid var(--ink);padding-top:var(--sp-2);color:var(--ink);font-weight:900}
+.links{display:flex;flex-wrap:wrap;gap:var(--sp-2) var(--sp-4);font-size:var(--fs-sm);margin:var(--sp-2) 0 0;padding:0;list-style:none}
+.watch{margin-top:var(--sp-5);padding:var(--sp-4);background:var(--paper-2);border-left:4px solid var(--tag);font-size:var(--fs-sm)}
+.watch p:last-child,.watch ul:last-child{margin-bottom:0}
+.watch ul{margin:0;padding-left:1.2em}
+
+/* ---------- 割引 ---------- */
+.deals{list-style:none;margin:var(--sp-5) 0 0;padding:0;display:grid;gap:var(--sp-5)}
+.deals li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:var(--sp-4)}
+.deals .save{font-family:var(--font-display);font-size:var(--fs-xl);line-height:1.2;color:var(--route)}
+.deals .save small{display:block;font-family:var(--font-body);font-size:var(--fs-xs);color:var(--muted);font-weight:700}
+.deals h3{font-size:var(--fs-lg);font-weight:900;margin-bottom:var(--sp-1)}
+.deals p{margin:0;font-size:var(--fs-sm);color:var(--ink-soft)}
+
+/* ---------- 日にち ---------- */
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin-top:var(--sp-5);font-size:var(--fs-sm)}
+.cal div{padding:var(--sp-2) var(--sp-1);text-align:center;border-radius:3px;background:var(--paper-2);line-height:1.3}
+.cal .h{background:none;color:var(--muted);font-size:var(--fs-xs);font-weight:700}
+.cal .go{background:var(--route);color:var(--paper);font-weight:700}
+.cal .ok{background:var(--route-soft);color:var(--route);font-weight:700}
+.cal .ng{background:var(--paper-2);color:var(--muted);text-decoration:line-through}
+.cal .fes{box-shadow:inset 0 -4px 0 var(--tag)}
+.cal small{display:block;font-size:.65rem;color:inherit;opacity:.85}
+
+/* ---------- 決めること ---------- */
+.todo{counter-reset:t;list-style:none;margin:var(--sp-5) 0 0;padding:0}
+.todo li{counter-increment:t;position:relative;padding:0 0 var(--sp-4) 2.6em}
+.todo li::before{content:counter(t);position:absolute;left:0;top:0;width:1.8em;height:1.8em;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-size:var(--fs-sm);font-weight:700}
+.todo b{display:block}
+
+.src{font-size:var(--fs-sm);color:var(--ink-soft)}
+.src ul{padding-left:1.2em}
+.src li{margin:var(--sp-1) 0;overflow-wrap:anywhere}
+
+footer{margin-top:var(--sp-9);padding:var(--sp-8) 0;background:var(--ink);color:var(--paper)}
+footer p.big{font-family:var(--font-display);font-size:clamp(1.6rem,6vw,2.4rem);line-height:1.3;margin:0 0 var(--sp-4);word-break:keep-all}
+footer p{color:var(--on-ink-soft)}
+footer a{color:var(--tag)}
+
+@media (max-width:560px){
+  header.top{padding-top:var(--sp-7)}
+  .bar-row,.scale{grid-template-columns:7.2em minmax(0,1fr)}
+  .plan-head{grid-template-columns:auto minmax(0,1fr)}
+  .ticket{width:52px;height:64px;font-size:1.8rem}
+  .deals li{grid-template-columns:1fr;gap:var(--sp-1)}
+  .matrix{font-size:var(--fs-xs);border-spacing:2px}
+  .matrix td{padding:var(--sp-2) 2px}
+  .routes th{width:auto}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>2月、4人で<wbr>スキーに行く。<wbr>どこにする？</h1>
+    <p class="sub">2泊3日・2027年2月上旬〜中旬。東京・神奈川・茨城・長野から集まる4人で、安く行ける行き先を5つくらべました。</p>
+    <p class="meta">調べた日：2026年12月19日。値段は「目安」です。予約の画面で必ず確かめてください。</p>
+
+    <div class="answer">
+      <h2>先に結論</h2>
+      <ul>
+        <li>推しは <strong>A 志賀高原</strong>。長野駅に集合しやすく、<strong>平日なら「雪マジ」でリフト代が0円</strong>（19〜22歳）。宿の温泉つき。</li>
+        <li>夜も遊びたいなら <strong>B 野沢温泉</strong>、関東の3人の移動をいちばん短くするなら <strong>C 湯沢</strong>。</li>
+        <li>日にちは <strong>2/15（月）〜2/17（水）</strong>が第一候補。2/11〜14 は祝日と週末で高く、北海道は2/4〜11が雪まつりで高い。</li>
+        <li>4人の生年月日が <strong>2004年4月2日〜2008年4月1日</strong>なら全員「雪マジ」の対象。<a href="#yukimaji">登録は前日まで</a>。</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 地図 ===== -->
+<section id="map">
+  <div class="wide">
+    <h2>4人の家から、5つの行き先へ</h2>
+    <p class="lead">新幹線の線でつながっている所ほど集まりやすい。長野の1人がいるので、北陸新幹線の先（長野駅・飯山駅）で合流する形がいちばん無理がありません。</p>
+    <figure class="map">
+      <svg viewBox="0 0 400 330" role="img" aria-label="東京・神奈川・茨城・長野と、志賀高原・野沢温泉・湯沢・白馬・北海道のつながりを表した路線の図">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M318 268 L300 236 L245 205 L190 205 L120 175 L128 105" stroke="var(--route)" stroke-width="5"/>
+          <path d="M245 205 L292 100" stroke="var(--route)" stroke-width="5"/>
+          <path d="M372 200 L318 268" stroke="var(--ink-soft)" stroke-width="2.5"/>
+          <path d="M306 306 L318 268" stroke="var(--ink-soft)" stroke-width="2.5"/>
+          <path d="M120 175 L160 140" stroke="var(--route)" stroke-width="3" stroke-dasharray="1 6"/>
+          <path d="M128 105 L140 62" stroke="var(--route)" stroke-width="3" stroke-dasharray="1 6"/>
+          <path d="M120 175 L50 142" stroke="var(--route)" stroke-width="3" stroke-dasharray="1 6"/>
+          <path d="M326 276 C 396 230, 398 100, 352 32" stroke="var(--ink-soft)" stroke-width="2" stroke-dasharray="7 6"/>
+          <path d="M376 194 C 392 140, 388 80, 362 32" stroke="var(--ink-soft)" stroke-width="2" stroke-dasharray="7 6"/>
+        </g>
+        <g fill="var(--paper)" stroke="var(--route)" stroke-width="3">
+          <circle cx="300" cy="236" r="5"/><circle cx="245" cy="205" r="5"/><circle cx="190" cy="205" r="5"/><circle cx="128" cy="105" r="5"/><circle cx="292" cy="100" r="5"/>
+        </g>
+        <g font-family="Zen Kaku Gothic New, sans-serif" font-size="12" fill="var(--ink-soft)">
+          <text x="308" y="236">大宮</text><text x="232" y="226">高崎</text><text x="170" y="226">軽井沢</text><text x="94" y="110">飯山</text>
+        </g>
+        <g fill="var(--ink)">
+          <circle cx="318" cy="268" r="8"/><circle cx="306" cy="306" r="8"/><circle cx="372" cy="200" r="8"/><circle cx="120" cy="175" r="8"/>
+        </g>
+        <g font-family="Zen Kaku Gothic New, sans-serif" font-size="15" font-weight="700" fill="var(--ink)">
+          <text x="270" y="274">東京</text><text x="242" y="312">神奈川</text><text x="324" y="190">茨城</text><text x="76" y="202">長野</text>
+        </g>
+        <g font-family="Dela Gothic One, sans-serif" font-size="14" fill="var(--tag-ink)">
+          <rect x="150" y="116" width="88" height="24" rx="3" fill="var(--tag)"/><text x="157" y="133">A 志賀高原</text>
+          <rect x="100" y="38" width="88" height="24" rx="3" fill="var(--tag)"/><text x="107" y="55">B 野沢温泉</text>
+          <rect x="296" y="78" width="60" height="24" rx="3" fill="var(--tag)"/><text x="303" y="95">C 湯沢</text>
+          <rect x="6" y="118" width="60" height="24" rx="3" fill="var(--tag)"/><text x="13" y="135">D 白馬</text>
+          <rect x="314" y="8" width="76" height="24" rx="3" fill="var(--tag)"/><text x="321" y="25">E 北海道</text>
+        </g>
+      </svg>
+      <figcaption>
+        <span class="lg"><b></b>4人の家（ざっくりの位置）</span>
+        <span class="lg"><i></i>新幹線</span>
+        <span class="lg"><i class="bus"></i>バス</span>
+        <span class="lg"><i class="fly"></i>飛行機（成田・羽田・茨城空港から）</span>
+        <span class="lg"><u></u>行き先</span>
+        <span>※ 位置は実際の地図ではなく、線のつながりを見るための図です。</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== くらべ ===== -->
+<section id="compare">
+  <div class="wrap">
+    <h2>1人いくら？ 何時間？</h2>
+    <p class="lead">東京の人の場合の、<b>往復の交通＋宿2泊＋リフト2日分</b>。平日に行き、雪マジなど使える割引を使った金額です。板やウェアを借りる人は、2日で<b>約8,000〜13,000円</b>足してください。</p>
+
+    <div class="bars" role="list">
+      <div class="bar-row" role="listitem"><div class="who"><a href="#plan-a">A 志賀高原</a><span>3.2万〜4.3万</span></div><div class="track"><div class="range hot" style="left:45.7%;width:15.7%"></div></div></div>
+      <div class="bar-row" role="listitem"><div class="who"><a href="#plan-b">B 野沢温泉</a><span>4.4万〜5.2万</span></div><div class="track"><div class="range" style="left:62.9%;width:11.4%"></div></div></div>
+      <div class="bar-row" role="listitem"><div class="who"><a href="#plan-c">C 湯沢</a><span>2.6万〜4.3万</span></div><div class="track"><div class="range" style="left:37.1%;width:24.3%"></div></div></div>
+      <div class="bar-row" role="listitem"><div class="who"><a href="#plan-d">D 白馬</a><span>3.4万〜4.2万</span></div><div class="track"><div class="range" style="left:48.6%;width:11.4%"></div></div></div>
+      <div class="bar-row" role="listitem"><div class="who"><a href="#plan-e">E 北海道</a><span>4.3万〜5.9万</span></div><div class="track"><div class="range" style="left:61.4%;width:22.9%"></div></div></div>
+    </div>
+    <div class="scale"><span></span><div><span>0</span><span>3.5万</span><span>7万円</span></div></div>
+    <p class="note" style="margin-top:var(--sp-3)">食事：A の上の金額は宿の2食つき。ほかは素泊まり中心なので、食費（1日3,000円ほど）が別にかかります。</p>
+
+    <h3 style="font-size:var(--fs-lg);font-weight:900;margin-top:var(--sp-7)">片道の時間（乗りかえ・待ち時間こみのざっくり）</h3>
+    <div class="scroll-x">
+    <table class="matrix">
+      <thead><tr><th></th><th>東京</th><th>神奈川</th><th>茨城</th><th>長野</th></tr></thead>
+      <tbody>
+        <tr><th>A 志賀高原</th><td class="t3">3時間</td><td class="t3">3.5時間</td><td class="t4">4.5時間</td><td class="t1">1.5時間</td></tr>
+        <tr><th>B 野沢温泉</th><td class="t2">2.5時間</td><td class="t3">3時間</td><td class="t3">4時間</td><td class="t1">1時間</td></tr>
+        <tr><th>C 湯沢</th><td class="t1">1.5時間</td><td class="t2">2時間</td><td class="t3">3時間</td><td class="t3">3時間</td></tr>
+        <tr><th>D 白馬</th><td class="t3">3〜4.5時間</td><td class="t3">3.5時間</td><td class="t4">4.5時間</td><td class="t1">1.5時間</td></tr>
+        <tr><th>E 北海道</th><td class="t3">4時間</td><td class="t4">4.5時間</td><td class="t3">4時間</td><td class="t4">夜行バス<br>＋飛行機</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note">色が濃いほど近い。時間はこちらで見積もった目安です（駅〜スキー場のバスまで含む）。</p>
+  </div>
+</section>
+
+<!-- ===== A 志賀高原 ===== -->
+<article class="plan" id="plan-a">
+  <div class="wrap">
+    <div class="plan-head">
+      <div class="ticket" aria-hidden="true">A</div>
+      <div>
+        <h2>志賀高原 — いちばんの推し</h2>
+        <p class="tagline">長野駅に集合して、バス1本。雪がいい・広い・平日はリフト0円。</p>
+      </div>
+    </div>
+    <div class="price">
+      <div class="big">3.2万〜4.3万<small>円（東京の人）</small></div>
+      <div class="others">長野の人 約1.5万〜2.6万／神奈川 +約1,000円／茨城 +約5,000〜8,000円</div>
+    </div>
+
+    <h3>いいところ</h3>
+    <ul class="good">
+      <li>志賀高原は<b>18のスキー場がつながった</b>大きな山。雪が軽くてきれいで、初めての人から上級者まで回れる。</li>
+      <li><mark>「雪マジ」は志賀高原で平日に使える</mark>ので、19〜22歳ならリフト代が2回まで0円。</li>
+      <li>温泉の宿が多く、<b>25歳以下だけの2食つきプラン</b>（1泊 10,000円〜）がある宿も。</li>
+    </ul>
+    <p class="note" style="margin-top:var(--sp-3)">弱いところ：温泉街のような夜の店は少ない。夜は宿でのんびり。</p>
+
+    <h3>4人の行き方（集合：長野駅 10時半ごろ）</h3>
+    <table class="routes">
+      <tr><th>東京</th><td>東京駅 → 北陸新幹線で長野（約1時間20分〜）。片道 8,450円（指定席）</td></tr>
+      <tr><th>神奈川</th><td>東京駅か大宮駅まで出て、東京の人と同じ新幹線に</td></tr>
+      <tr><th>茨城</th><td>水戸 → 特急ときわで上野（約1時間15分）→ 上野から同じ新幹線に</td></tr>
+      <tr><th>長野</th><td>長野駅で待つ</td></tr>
+      <tr><th>全員</th><td>長野駅 → 志賀高原は長電バスの急行で約1時間35分・片道 2,800円</td></tr>
+    </table>
+    <p class="note" style="margin-top:var(--sp-2)">もっと安く：東京駅 23:59 発の夜行バス「雪物語」（志賀高原まで最大 8,000円）。朝から滑れるぶん、新幹線より安くなることも。</p>
+
+    <h3>3日間の流れ（例）</h3>
+    <ol class="days">
+      <li><b>1日目</b>朝に出発 → 長野駅で合流 → バスで志賀高原 → 宿に荷物を置いて午後すべる（雪マジ 1回目）→ 宿の温泉</li>
+      <li><b>2日目</b>1日すべる（雪マジ 2回目）。いくつかのスキー場をはしごする</li>
+      <li><b>3日目</b>朝すべる（ここは有料）か、温泉に入ってゆっくり → 昼のバスで長野駅 → 解散</li>
+    </ol>
+
+    <h3>お金の内訳（東京の人・1人）</h3>
+    <dl class="cost">
+      <dt>新幹線 往復（東京⇔長野）</dt><dd>16,900円</dd>
+      <dt>バス 往復（長野駅⇔志賀高原）</dt><dd>5,600円</dd>
+      <dt>宿 2泊（割り切り素泊まり 4,500円〜／25歳以下2食つき 10,000円〜）</dt><dd>9,000〜20,000円</dd>
+      <dt>リフト 2日（雪マジ・平日）</dt><dd>0円</dd>
+      <dt class="sum">合計</dt><dd class="sum">約31,500〜42,500円</dd>
+    </dl>
+    <p class="note" style="margin-top:var(--sp-2)">雪マジが使えない人は、全山共通券のネット価格 2日 16,500円 を足す。</p>
+
+    <h3>宿の候補</h3>
+    <ul class="good">
+      <li><b>志賀スイスイン</b>：天然温泉の露天風呂。素泊まり 6,500円〜、割り切り素泊まり 4,500円〜、<mark>25歳以下2食つき 10,000円〜</mark></li>
+      <li><b>ホテルアストリア</b>：素泊まり 8,700円〜、2食つき 11,700円〜</li>
+      <li><b>志賀高原ホテル一望閣</b>：硫黄の温泉、2食つき 9,600円〜</li>
+    </ul>
+    <ul class="links">
+      <li><a href="https://resv.shigakogen.gr.jp/berg" target="_blank" rel="noopener">志賀スイスインの予約ページ</a></li>
+      <li><a href="https://shigakogen-ski.or.jp/ticket/online.html" target="_blank" rel="noopener">志賀高原のリフト券（公式）</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BF%97%E8%B3%80%E9%AB%98%E5%8E%9F" target="_blank" rel="noopener">地図で見る</a></li>
+    </ul>
+  </div>
+</article>
+
+<!-- ===== B 野沢温泉 ===== -->
+<article class="plan" id="plan-b">
+  <div class="wrap">
+    <div class="plan-head">
+      <div class="ticket" aria-hidden="true">B</div>
+      <div>
+        <h2>野沢温泉 — 夜がいちばん楽しい</h2>
+        <p class="tagline">無料の外湯13か所と温泉街。リフトは大きいスキー場の中では安め。</p>
+      </div>
+    </div>
+    <div class="price">
+      <div class="big">4.4万〜5.2万<small>円（東京の人）</small></div>
+      <div class="others">長野の人 約2.7万〜3.5万／神奈川 +約1,000円／茨城 +約5,000〜8,000円</div>
+    </div>
+
+    <h3>いいところ</h3>
+    <ul class="good">
+      <li>温泉街に<b>無料の外湯が13か所</b>。夜はお湯めぐりと飲み食いで遊べる。</li>
+      <li>リフトは 2日券 14,500円。上級者向けのコースも多い。</li>
+    </ul>
+    <p class="note" style="margin-top:var(--sp-3)">弱いところ：雪マジは使えない（参加していない）。そのぶんAより高い。</p>
+
+    <h3>4人の行き方（集合：飯山駅）</h3>
+    <table class="routes">
+      <tr><th>東京</th><td>東京駅 → 北陸新幹線で飯山（約1時間45分）。片道 8,890円</td></tr>
+      <tr><th>神奈川</th><td>東京駅か大宮駅で同じ新幹線に</td></tr>
+      <tr><th>茨城</th><td>水戸 → 特急ときわで上野 → 同じ新幹線に</td></tr>
+      <tr><th>長野</th><td>長野駅 → 新幹線で飯山（1駅）</td></tr>
+      <tr><th>全員</th><td>飯山駅 → 「野沢温泉ライナー」で約25分・600円</td></tr>
+    </table>
+
+    <h3>3日間の流れ（例）</h3>
+    <ol class="days">
+      <li><b>1日目</b>飯山駅で合流 → 野沢温泉 → 午後すべる → 夜は外湯めぐり（大湯など）と温泉街でごはん</li>
+      <li><b>2日目</b>1日すべる → 夜は別の外湯と、居酒屋</li>
+      <li><b>3日目</b>朝ゆっくり → 温泉まんじゅうなどお土産 → バスで飯山駅 → 解散</li>
+    </ol>
+
+    <h3>お金の内訳（東京の人・1人）</h3>
+    <dl class="cost">
+      <dt>新幹線 往復（東京⇔飯山）</dt><dd>17,780円</dd>
+      <dt>バス 往復（飯山駅⇔野沢温泉）</dt><dd>1,200円</dd>
+      <dt>宿 2泊（民宿 素泊まり 5,100円〜／朝食つき 9,000円〜）</dt><dd>10,200〜18,000円</dd>
+      <dt>リフト 2日券</dt><dd>14,500円</dd>
+      <dt class="sum">合計</dt><dd class="sum">約43,700〜51,500円</dd>
+    </dl>
+
+    <h3>宿の候補</h3>
+    <ul class="good">
+      <li><b>民宿 源六</b>：12畳の和室に4人、朝食つき 9,000円〜（12/19 に見たとき、このプランは売り切れ）</li>
+      <li><b>民宿 梅之屋</b>：素泊まり 5,100円〜</li>
+      <li><b>ニューほしば</b>：6,000円〜</li>
+    </ul>
+    <ul class="links">
+      <li><a href="https://nozawaski.com/winter/lift_price/" target="_blank" rel="noopener">野沢温泉スキー場のリフト券（公式）</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%87%8E%E6%B2%A2%E6%B8%A9%E6%B3%89+%E6%B0%91%E5%AE%BF" target="_blank" rel="noopener">野沢温泉の民宿を地図で見る</a></li>
+    </ul>
+  </div>
+</article>
+
+<!-- ===== C 湯沢 ===== -->
+<article class="plan" id="plan-c">
+  <div class="wrap">
+    <div class="plan-head">
+      <div class="ticket" aria-hidden="true">C</div>
+      <div>
+        <h2>湯沢 — 関東の3人がいちばん楽</h2>
+        <p class="tagline">東京から新幹線で約75分。宿が安く、駅前に店も多い。</p>
+      </div>
+    </div>
+    <div class="price">
+      <div class="big">2.6万〜4.3万<small>円（東京の人）</small></div>
+      <div class="others">長野の人 約3.2万〜4.9万（遠回りになる）／神奈川 +約1,000円／茨城 +約5,000〜8,000円</div>
+    </div>
+
+    <h3>いいところ</h3>
+    <ul class="good">
+      <li>東京・神奈川・茨城の3人には<b>いちばん近くて安い</b>。</li>
+      <li><mark>舞子スノーリゾートは 18〜22歳が平日2回まで無料</mark>、かぐらも平日は雪マジで無料。岩原はリフトが安い（1日 5,500円）。</li>
+      <li>宿「サカエヤ」は岩原スキー場の前。<b>平日・和室に4人で素泊まり 5,800円</b>。</li>
+    </ul>
+    <div class="watch">
+      <p><b>長野の人だけ遠い。</b>長野 → 高崎で乗りかえ → 越後湯沢で 2時間以上・片道1万円ほど（こちらの見積もり・未確認）。このプランにするなら、<b>4人の交通費を合計して4で割る</b>と不公平が出ません。</p>
+    </div>
+
+    <h3>4人の行き方（集合：越後湯沢駅）</h3>
+    <table class="routes">
+      <tr><th>東京</th><td>東京駅 → 上越新幹線で越後湯沢（約75分）。片道 6,900円</td></tr>
+      <tr><th>神奈川</th><td>東京駅か大宮駅で同じ新幹線に</td></tr>
+      <tr><th>茨城</th><td>水戸 → 特急ときわで上野 → 同じ新幹線に</td></tr>
+      <tr><th>長野</th><td>長野 → 北陸新幹線で高崎 → 上越新幹線で越後湯沢</td></tr>
+    </table>
+
+    <h3>3日間の流れ（例）</h3>
+    <ol class="days">
+      <li><b>1日目</b>越後湯沢駅で合流 → 宿（岩原）に荷物 → 午後、目の前の岩原スキー場ですべる</li>
+      <li><b>2日目</b>舞子スノーリゾートへ（18〜22歳は平日無料の1回目）</li>
+      <li><b>3日目</b>午前すべる（舞子の2回目か、かぐら）→ 越後湯沢駅で「ぽんしゅ館」など → 帰る</li>
+    </ol>
+
+    <h3>お金の内訳（東京の人・1人）</h3>
+    <dl class="cost">
+      <dt>新幹線 往復（東京⇔越後湯沢）</dt><dd>13,800円</dd>
+      <dt>宿 2泊（サカエヤ 平日 素泊まり 5,800円／2食つき 11,500円）</dt><dd>11,600〜23,000円</dd>
+      <dt>リフト（舞子・かぐらは平日0円、岩原は 5,500円）</dt><dd>0〜5,500円</dd>
+      <dt class="sum">合計</dt><dd class="sum">約25,400〜42,300円</dd>
+    </dl>
+    <p class="note" style="margin-top:var(--sp-2)">サカエヤの料金は平日。土曜・祝日の前の日は1部屋 28,000円（素泊まり）。駅とスキー場のあいだの送迎・バスの代金は別（確認していません）。</p>
+    <ul class="links">
+      <li><a href="https://www.iwapparasakaeya.com/facility/" target="_blank" rel="noopener">サカエヤ（公式）</a></li>
+      <li><a href="https://www.jre-travel.com/seasonal/ski/gala/" target="_blank" rel="noopener">新幹線＋リフトのパック（JR東日本びゅう）</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=%E8%88%9E%E5%AD%90%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88" target="_blank" rel="noopener">舞子スノーリゾートを地図で見る</a></li>
+    </ul>
+  </div>
+</article>
+
+<!-- ===== D 白馬 ===== -->
+<article class="plan" id="plan-d">
+  <div class="wrap">
+    <div class="plan-head">
+      <div class="ticket" aria-hidden="true">D</div>
+      <div>
+        <h2>白馬 — 山がいちばん大きい</h2>
+        <p class="tagline">北アルプスの景色。新宿からのバスが安く、22歳以下のリフト券がある。</p>
+      </div>
+    </div>
+    <div class="price">
+      <div class="big">3.4万〜4.2万<small>円（東京の人）</small></div>
+      <div class="others">長野の人 約2.8万〜3.6万／神奈川 ほぼ同じ／茨城 +約5,000〜8,000円</div>
+    </div>
+
+    <h3>いいところ</h3>
+    <ul class="good">
+      <li><mark>白馬47・白馬五竜に「ユース券」（13〜22歳）があり、1日 6,500円</mark>（大人は 10,000円）。窓口で買う。</li>
+      <li>新宿 → 白馬八方のバスが<b>月〜木なら片道 6,400円</b>。新幹線より安い。</li>
+      <li>外国からのお客さんが多く、夜のバーや店が多い。</li>
+    </ul>
+    <p class="note" style="margin-top:var(--sp-3)">弱いところ：バスは時間がかかる（4時間半ほど）。八方尾根は学割がなく 1日 9,800円。雪マジは白馬コルチナだけ（期間限定）。</p>
+
+    <h3>4人の行き方（集合：白馬八方バスターミナル）</h3>
+    <table class="routes">
+      <tr><th>東京</th><td>新宿 → アルピコの高速バスで白馬八方。片道 6,400円（月〜木）／7,800円（2/11〜14 など）</td></tr>
+      <tr><th>神奈川</th><td>新宿から同じバスに</td></tr>
+      <tr><th>茨城</th><td>水戸 → 新宿（特急か高速バス）→ 同じバスに</td></tr>
+      <tr><th>長野</th><td>長野駅 → 特急バスで白馬（約1時間10分・3,500円）</td></tr>
+    </table>
+
+    <h3>3日間の流れ（例）</h3>
+    <ol class="days">
+      <li><b>1日目</b>朝のバスで白馬へ → 昼に着いて宿に荷物 → 夕方は八方の温泉（宿で割引券あり）</li>
+      <li><b>2日目</b>白馬47・五竜で1日すべる（ユース券）</li>
+      <li><b>3日目</b>午前すべる（ユース券）→ 昼すぎのバスで帰る</li>
+    </ol>
+
+    <h3>お金の内訳（東京の人・1人）</h3>
+    <dl class="cost">
+      <dt>バス 往復（新宿⇔白馬八方・平日）</dt><dd>12,800円</dd>
+      <dt>宿 2泊（ヴィラ八方 素泊まり 4,000円〜 など）</dt><dd>8,000〜16,000円</dd>
+      <dt>リフト 2日（ユース券 6,500円×2）</dt><dd>13,000円</dd>
+      <dt class="sum">合計</dt><dd class="sum">約33,800〜41,800円</dd>
+    </dl>
+    <div class="watch">
+      <p><b>宿は必ず今も営業しているか確かめて。</b>安宿として名前が出てくる「ケイズハウス白馬」は 2025年8月に閉館しています（検索の要約にはまだ料金が出てくる）。</p>
+    </div>
+    <ul class="links">
+      <li><a href="https://hakuba47.co.jp/ja/lift-tickets" target="_blank" rel="noopener">白馬47・五竜のリフト券（ユース券）</a></li>
+      <li><a href="https://www.vill.hakuba.nagano.jp/stay/happo/779.html" target="_blank" rel="noopener">ヴィラ八方（白馬村のページ）</a></li>
+      <li><a href="https://www.happo-one.jp/ticket" target="_blank" rel="noopener">八方尾根のリフト券</a></li>
+    </ul>
+  </div>
+</article>
+
+<!-- ===== E 北海道 ===== -->
+<article class="plan" id="plan-e">
+  <div class="wrap">
+    <div class="plan-head">
+      <div class="ticket" aria-hidden="true">E</div>
+      <div>
+        <h2>北海道（札幌）— ちょっと奮発</h2>
+        <p class="tagline">札幌のゲストハウスに2泊して、日帰りで2つのスキー場へ。夜はすすきの。</p>
+      </div>
+    </div>
+    <div class="price">
+      <div class="big">4.3万〜5.9万<small>円（東京の人）</small></div>
+      <div class="others">食費を入れると約5〜7万円／長野の人は移動で +約1万円／道具を借りると +1.4万〜1.8万</div>
+    </div>
+
+    <h3>いいところ</h3>
+    <ul class="good">
+      <li>北海道の雪。札幌から<b>車なしで</b>日帰りで行けるスキー場が2つ以上ある。</li>
+      <li><mark>札幌国際は「往復バス＋1日券」のセットが 9,800円</mark>。</li>
+      <li>夜はすすきので、ラーメン・ジンギスカン・スープカレー。</li>
+    </ul>
+    <div class="watch">
+      <ul>
+        <li><b>雪まつり（2/4〜2/11）の間は飛行機も宿も高い。</b>2/15〜17 か 2/1〜3 が安い。</li>
+        <li>北海道のスキー場には<b>大学生の割引がない</b>（割引は中高生まで）。雪マジも札幌の近くは対象外。</li>
+        <li>飛行機の若者割（ANA「ユース」など）は<b>当日しか買えない</b>ので、4人で前もって組む旅には向かない。</li>
+      </ul>
+    </div>
+
+    <h3>4人の行き方（集合：新千歳空港）</h3>
+    <table class="routes">
+      <tr><th>東京</th><td>成田か羽田 → LCC など。2月平日の往復で 12,500〜18,710円ほど（予約サイトの最安値の例）</td></tr>
+      <tr><th>神奈川</th><td>羽田が近い。東京の人と同じ便に</td></tr>
+      <tr><th>茨城</th><td>水戸駅南口 → 茨城空港（バス 1,500円）→ スカイマークで新千歳。往復 17,320円ほど（例）</td></tr>
+      <tr><th>長野</th><td>長野 → 成田の夜行バス（6,000〜7,000円ほど）→ LCC。松本空港の便より1〜2万円安い</td></tr>
+      <tr><th>全員</th><td>新千歳空港 → JRで札幌・手稲（約50分・1,400円で手稲駅）</td></tr>
+    </table>
+    <p class="note" style="margin-top:var(--sp-2)">LCCは板・ボードを預けると別料金（ジェットスターは1つ 2,500円＋荷物の重さの枠）。道具は現地で借りるほうが楽。</p>
+
+    <h3>3日間の流れ（例）</h3>
+    <ol class="days">
+      <li><b>1日目</b>朝の便で新千歳 → JRで手稲駅 → バスでサッポロテイネ → 午後とナイター（〜20時）→ すすきのの宿</li>
+      <li><b>2日目</b>札幌国際の「バス＋1日券」セットで丸1日すべる → 夜はすすきの</li>
+      <li><b>3日目</b>札幌の街を見て、昼〜夕方の便で帰る</li>
+    </ol>
+
+    <h3>お金の内訳（東京の人・1人）</h3>
+    <dl class="cost">
+      <dt>飛行機 往復（荷物こみ）</dt><dd>17,000〜23,000円</dd>
+      <dt>空港⇔札幌の JR</dt><dd>約3,000円</dd>
+      <dt>宿 2泊（ゲストハウス）</dt><dd>6,000〜13,000円</dd>
+      <dt>リフト＋バス（1日半ぶん）</dt><dd>17,000〜20,000円</dd>
+      <dt class="sum">合計</dt><dd class="sum">約43,000〜59,000円</dd>
+    </dl>
+
+    <h3>宿の候補</h3>
+    <ul class="good">
+      <li><b>Guest House NONAKA</b>：大通・すすきのから歩いて10分。和室の個室で1人 5,000円〜（＋宿泊税 300円）。<b>2〜3人部屋なので4人なら2部屋</b>。</li>
+      <li><b>THE STAY SAPPORO</b>：すすきのから歩いて8分。2〜6人の個室あり（今の料金は日付を入れて確認）。</li>
+    </ul>
+    <ul class="links">
+      <li><a href="https://www.sapporo-kokusai.jp/price/tourpack.php" target="_blank" rel="noopener">札幌国際のバス＋1日券セット</a></li>
+      <li><a href="https://sapporo-teine.com/snow/lift-time" target="_blank" rel="noopener">サッポロテイネのリフト券</a></li>
+      <li><a href="https://ryokan-nonaka.com/nonaka/japanese/" target="_blank" rel="noopener">Guest House NONAKA</a></li>
+      <li><a href="https://www.jumbotours.co.jp/jj-tour/hokkaidoski/" target="_blank" rel="noopener">飛行機＋宿＋スキーのパック（JJ tour。手配より安ければこちら）</a></li>
+      <li><a href="https://www.snowfes.com/" target="_blank" rel="noopener">さっぽろ雪まつり（日程）</a></li>
+    </ul>
+  </div>
+</article>
+
+<!-- ===== 若者割 ===== -->
+<section id="yukimaji">
+  <div class="wrap">
+    <h2>22歳以下で安くなるもの</h2>
+    <p class="lead">効く順に並べました。年齢で決まるもの（学生でなくても使える）と、学生だけのものがあります。</p>
+    <ul class="deals">
+      <li>
+        <div class="save">0円<small>リフト・平日</small></div>
+        <div>
+          <h3>雪マジ（リクルート）</h3>
+          <p>2004年4月2日〜2008年4月1日生まれが対象。<b>1つのスキー場につき2回まで無料</b>（去年までに使った回数も数える）。前日までに<a href="https://majibu.jp/pickup/yukimaji/howto.html" target="_blank" rel="noopener">登録</a>（リクルートIDに本名・生年月日、SMSで本人確認）。当日はクーポンと<b>身分証の原本</b>を窓口で見せる。スマホの学生証はだめ。志賀高原・苗場・かぐら・軽井沢・富良野は<b>平日だけ</b>なので、祝日の2/11は使えない。<a href="https://majibu.jp/pickup/yukimaji/index.html" target="_blank" rel="noopener">参加スキー場の一覧</a></p>
+        </div>
+      </li>
+      <li>
+        <div class="save">6,500円<small>リフト1日</small></div>
+        <div>
+          <h3>白馬47・白馬五竜のユース券（13〜22歳）</h3>
+          <p>大人 10,000円 → 6,500円。土日も使える。窓口で買う（ネットでは売っていない）。<a href="https://hakuba47.co.jp/ja/lift-tickets" target="_blank" rel="noopener">公式</a></p>
+        </div>
+      </li>
+      <li>
+        <div class="save">0円<small>20歳の人</small></div>
+        <div>
+          <h3>プリンスの「平日20才リフト無料」</h3>
+          <p>2006年4月2日〜2007年4月1日生まれだけ。平日なら<b>何回でも</b>無料（苗場・かぐら・志賀高原焼額山・軽井沢・富良野など8か所）。この人は雪マジの2回を別のスキー場に回せる。<a href="https://www.princehotels.co.jp/ski/20lift/" target="_blank" rel="noopener">公式</a></p>
+        </div>
+      </li>
+      <li>
+        <div class="save">2割引<small>JRの乗車券</small></div>
+        <div>
+          <h3>JRの学割（学生だけ）</h3>
+          <p>片道100kmをこえる区間で、<b>乗車券だけ</b>2割引（特急券は割引なし）。学校で「学割証」をもらう。東京⇔長野なら往復で1,700円ほど安くなる。<a href="https://jreastfaq.jreast.co.jp/faq/show/2977?category_id=15&amp;site_domain=default" target="_blank" rel="noopener">JR東日本</a></p>
+        </div>
+      </li>
+      <li>
+        <div class="save">6,000<small>ポイントで往復</small></div>
+        <div>
+          <h3>JR SKISKI の「どこかにビューーン」スキー版</h3>
+          <p>JRE POINT 6,000ポイントで、東京・上野・大宮から往復の新幹線。行き先は越後湯沢・長野・飯山など17駅から<b>決まる</b>（自分では選べない）。ポイントがたまっている人向け。<a href="https://www.jreast.co.jp/press/2026/20261215_ho1.pdf" target="_blank" rel="noopener">JR東日本の発表</a></p>
+        </div>
+      </li>
+    </ul>
+    <div class="watch" style="margin-top:var(--sp-6)">
+      <p><b>今年は使えないもの</b></p>
+      <ul>
+        <li>えきねっとの「トクだ値」（新幹線の早割）は 2026年9月で終わった。</li>
+        <li>JR東日本の「キュンパス」（平日の新幹線乗り放題）は、12/18 の時点でまだ発表なし。去年と同じなら2月中旬からで、2月上旬の旅には間に合わないかもしれない。</li>
+        <li>北海道のスキー場（テイネ・札幌国際・キロロ・ルスツ）の大学生割引はない。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 日にち ===== -->
+<section id="dates">
+  <div class="wrap">
+    <h2>いつ行く？</h2>
+    <p class="lead">平日の月〜水がいちばん安く、雪マジも使える。2/11（木）は祝日、2/12〜14 は連休で、バスも宿も高い。</p>
+    <div class="cal" aria-label="2027年2月のカレンダー">
+      <div class="h">月</div><div class="h">火</div><div class="h">水</div><div class="h">木</div><div class="h">金</div><div class="h">土</div><div class="h">日</div>
+      <div class="ok">1<small>本州◎ 北海道◎</small></div><div class="ok">2</div><div class="ok">3</div><div class="fes">4<small>雪まつり</small></div><div class="fes">5</div><div class="ng fes">6</div><div class="ng fes">7</div>
+      <div class="ok fes">8<small>本州◎</small></div><div class="ok fes">9</div><div class="ok fes">10</div><div class="ng fes">11<small>祝日</small></div><div class="ng">12</div><div class="ng">13</div><div class="ng">14</div>
+      <div class="go">15<small>推し</small></div><div class="go">16</div><div class="go">17</div><div class="ok">18</div><div class="ok">19</div><div class="ng">20</div><div class="ng">21</div>
+    </div>
+    <p class="note" style="margin-top:var(--sp-3)">濃い青＝推し（5つのプランどれでも安い）／薄い青＝平日で安い／黄色の下線＝さっぽろ雪まつり（2/4〜2/11・北海道は高い）／線で消した日＝土日・祝日・連休。</p>
+  </div>
+</section>
+
+<!-- ===== 決めること ===== -->
+<section id="decide">
+  <div class="wrap">
+    <h2>4人で決めること・予約の順番</h2>
+    <ol class="todo">
+      <li><b>行き先を A〜E から1つ</b>（迷ったら A 志賀高原）</li>
+      <li><b>日にち</b>：平日の月〜水が3日とれるか（推し 2/15〜17）</li>
+      <li><b>4人の生年月日</b>：2004年4月2日〜2008年4月1日なら雪マジが使える。2004年1月〜4月1日生まれは22歳でも対象外</li>
+      <li><b>学生かどうか</b>：学生ならJRの学割が使える（学割証を学校でもらう）</li>
+      <li><b>道具</b>：スキーかボードか、板・ウェアを持っているか（借りる人はレンタルをネット予約）</li>
+      <li><b>車</b>：長野の人がスタッドレスタイヤの車を出せるなら、長野駅で拾ってもらうと A・B・D のバス代が浮く（4人＋板4本は荷物に注意）</li>
+      <li><b>予約</b>：まず宿（4人部屋は早く埋まる）→ 新幹線・バス・飛行機 → 雪マジの登録（前日まで）→ レンタル</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== 出典 ===== -->
+<section id="sources">
+  <div class="wrap src">
+    <h2 style="font-size:var(--fs-lg)">調べたページ（2026年12月19日に確認）</h2>
+    <ul>
+      <li>雪マジ：<a href="https://majibu.jp/pickup/yukimaji/howto.html" target="_blank" rel="noopener">使い方</a>／<a href="https://www.jalan.net/majibu/" target="_blank" rel="noopener">対象の生年月日</a></li>
+      <li>志賀高原：<a href="https://shigakogen-ski.or.jp/ticket/online.html" target="_blank" rel="noopener">リフト券</a>／<a href="https://resv.shigakogen.gr.jp/berg" target="_blank" rel="noopener">志賀スイスイン</a></li>
+      <li>野沢温泉：<a href="https://nozawaski.com/winter/lift_price/" target="_blank" rel="noopener">リフト券</a></li>
+      <li>湯沢：<a href="https://www.iwapparasakaeya.com/facility/" target="_blank" rel="noopener">サカエヤ</a>／<a href="https://www.jre-travel.com/seasonal/ski/gala/" target="_blank" rel="noopener">びゅう</a>／<a href="https://ishiuchi.or.jp/winter/news/8731/" target="_blank" rel="noopener">石打丸山の学生券（学生証・前日までネット 3,900〜5,900円）</a></li>
+      <li>白馬：<a href="https://hakuba47.co.jp/ja/lift-tickets" target="_blank" rel="noopener">白馬47</a>／<a href="https://www.happo-one.jp/ticket" target="_blank" rel="noopener">八方尾根</a>／<a href="https://www.vill.hakuba.nagano.jp/stay/happo/779.html" target="_blank" rel="noopener">ヴィラ八方</a>／<a href="https://kshouse.jp/hakuba-j/room.html" target="_blank" rel="noopener">ケイズハウス白馬（閉館のお知らせ）</a></li>
+      <li>北海道：<a href="https://www.snowfes.com/" target="_blank" rel="noopener">雪まつり</a>／<a href="https://sapporo-teine.com/snow/plan/bus-pack" target="_blank" rel="noopener">テイネのバスパック</a>／<a href="https://www.sapporo-kokusai.jp/price/" target="_blank" rel="noopener">札幌国際の料金</a>／<a href="https://www.ibako.co.jp/airport/ibaraki/from_ibaraki_airport.html" target="_blank" rel="noopener">茨城空港のバス</a>／<a href="https://www.jetstar.com/jp/ja/help/articles/oversized-baggage" target="_blank" rel="noopener">ジェットスターの大きな荷物</a></li>
+      <li>交通の割引：<a href="https://www.jreast.co.jp/press/2026/20260807_ho02.pdf" target="_blank" rel="noopener">トクだ値の見直し</a>／<a href="https://www.ana.co.jp/ja/jp/guide/plan/fare/domestic/youth/" target="_blank" rel="noopener">ANA ユース</a>／<a href="https://www.princehotels.co.jp/ski/20lift/" target="_blank" rel="noopener">プリンス 20才無料</a></li>
+    </ul>
+    <p>新幹線・バスの一部の料金、片道の時間、レンタル代は、予約サイトやまとめサイトの情報と、こちらの見積もりです。公式で確かめていない数字があります。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="big">決まったら、<wbr>まず宿を押さえよう。</p>
+    <p>どれにするか決まったら、そのプランだけ「いつ・何を予約するか」の表に作り直します。</p>
+  </div>
+</footer>
+
+</body>
+</html>
